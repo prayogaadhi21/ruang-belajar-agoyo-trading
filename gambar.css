@@ -1,0 +1,46 @@
+/* Ruang Belajar Agoyo Trading — gaya untuk gambar & ilustrasi */
+.ill text{fill:var(--text);font-family:var(--font)}
+.ill .i-bg{fill:var(--primary-soft)}
+.ill .i-card{fill:var(--card)}
+.ill .i-ink{fill:var(--text)}
+.ill .i-mut{fill:var(--muted)}
+.ill .i-pri{fill:var(--primary)}
+.ill .i-acc{fill:var(--accent)}
+.ill .i-up{fill:var(--up)}
+.ill .i-dn{fill:var(--down)}
+.ill .s-line{stroke:var(--line)}
+.ill .s-card{stroke:var(--card)}
+.ill .s-ink{stroke:var(--text)}
+.ill .s-mut{stroke:var(--muted)}
+.ill .s-pri{stroke:var(--primary)}
+.ill .s-acc{stroke:var(--accent)}
+.ill .s-up{stroke:var(--up)}
+.ill .s-dn{stroke:var(--down)}
+.ill .t-card{fill:var(--card)}
+.ill .t-mut{fill:var(--muted)}
+.ill .t-up{fill:var(--up)}
+.ill .t-dn{fill:var(--down)}
+.ill .t-acc{fill:var(--accent)}
+
+/* Gambar di materi */
+.fig{margin:0 0 1.3em;text-align:center}
+.fig svg{max-width:100%;height:auto}
+.fig figcaption{font-size:.85rem;color:var(--muted);margin-top:6px;line-height:1.45}
+.banner svg{display:block;width:100%;height:auto;margin:0 0 1.1em}
+
+/* Gambar di contoh soal & soal latihan */
+.figwrap{display:block;margin:12px 0 4px;text-align:center;font-weight:400}
+.figwrap svg{max-width:100%;max-height:230px;width:auto;height:auto}
+
+/* Beranda */
+.hero{position:relative;overflow:hidden}
+.hero>*:not(.hero-ill){position:relative;z-index:1}
+.hero-ill{position:absolute;right:-6px;bottom:-4px;width:44%;max-width:420px;pointer-events:none}
+.hero-ill svg{display:block;width:100%;height:auto}
+@media (min-width:761px){.hero{padding-right:max(20px,42%);min-height:250px}}
+@media (max-width:760px){.hero-ill{opacity:.22;width:85%}}
+
+/* Ikon daftar materi */
+.mod-ico{margin-left:auto;flex:0 0 60px;height:60px;border-radius:14px;background:var(--primary-soft);display:grid;place-items:center}
+.mod-ico svg{width:46px;height:46px}
+@media (max-width:480px){.mod-ico{flex-basis:48px;height:48px}.mod-ico svg{width:36px;height:36px}}
